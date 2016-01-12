@@ -1,6 +1,4 @@
-This tutorial provides a quick introduction to using SparkCLR M1.
-
-The ultimate goal of SparkCLR is to provide C# bindings for Apache Spark Core, Spark Streaming, and Spark Shell, and support both Windows and popular Linux distributions. In M1, we primarily focus on Spark Core API and Windows support.
+The goal of SparkCLR is to provide C# bindings for Apache Spark Core, Spark Streaming, and Spark Shell, and support both Windows and popular Linux distributions. This tutorial provides a quick introduction for creating applications using SparkCLR M1 on Windows.
 
 You can download pre-built SparkCLR releases from https://github.com/Microsoft/SparkCLR/releases. When you unzip sparkclr zip file, you will see a directory layout as follows - 
 
