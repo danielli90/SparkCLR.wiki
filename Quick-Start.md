@@ -7,10 +7,12 @@ You can download the latest SparkCLR releases from https://github.com/Microsoft/
 ````    
 .  
 +-- run
-|   +-- bin: SparkCLR Nuget package binaries and its dependencies
-|   +-- lib: SparkCLR Maven Central package
-|   +-- data: 
-+-- localscript 
+|   +-- bin:     SparkCLR Nuget package binaries and its dependencies
+|   +-- data:    Data files used by the samples
+|   +-- lib:     SparkCLR Maven Central package
+|   +-- samples: SparkCLR samples
+|   +-- scripts: SparkCLR job submission scripts
++-- localscript: Scripts for running samples in local mode
 ```` 
 
 
