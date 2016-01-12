@@ -5,9 +5,9 @@ The ultimate goal of SparkCLR is to provide C# bindings for Apache Spark Core, S
 You can download the latest SparkCLR releases from https://github.com/Microsoft/SparkCLR/releases. When you unzip sparkclr zip file, you will have a directory layout as follows - 
 
 .
-+-- run
-|   +-- bin
-|   +-- lib
-+-- localscript
++-- run  
+|   +-- bin  
+|   +-- lib  
++-- localscript  
 
 
