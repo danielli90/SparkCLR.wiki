@@ -37,5 +37,7 @@ cd localmode
 runsamples.cmd --exe Pi.exe <Pi\bin\[debug|release]> spark.local.dir %temp%
 ````
 
-
+## Run first SparkCLR application in Spark Standalone Cluster
+### Client Mode
+### Cluster Mode
 
