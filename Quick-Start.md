@@ -28,8 +28,8 @@ First, you need to download pre-built SparkCLR distributions from https://github
 
 You can run all the samples locally by invoking `localmode\RunSamples.cmd`. The script automatically downloads Apache Spark distribution and run the samples on your local machine. Note: Apache Spark distribution is a greater than 200 Mbytes download; `Runsamples.cmd` only downloads the Apache Spark distribution once.
 
-## Run first SparkCLR application
-You can always start with `examples\Pi`. The steps below help you run your first SparkCLR application locally - 
+## Run SparkCLR application in local mode
+Using `examples\Pi` as a reference, the steps below help you run SparkCLR application in local mode -
 * Build the project in Visual Studio 2013 or above. Note that SparkCLR package referenced in `packages.config` and `Pi.csproj` will be automatically downloaded by Visual Studio (`nuget restore`) from <http://nuget.org>;
 * Invoke `runsample.cmd`: 
 ````  
@@ -37,7 +37,7 @@ cd localmode
 runsamples.cmd --exe Pi.exe <Pi\bin\[debug|release]> spark.local.dir %temp%
 ````
 
-## Run first SparkCLR application in Spark Standalone Cluster
+## Submit SparkCLR application in Spark Standalone Cluster
 ### Client Mode
 ### Cluster Mode
 
