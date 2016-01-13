@@ -1,4 +1,4 @@
-The goal of SparkCLR is to provide C# bindings for Apache Spark Core, Spark Streaming, Spark Shell, and support both Windows and popular Linux distributions. This tutorial provides a quick introduction for creating applications using SparkCLR M1 on Windows.    
+The goal of SparkCLR is to provide C# bindings for Apache Spark Core, Spark Streaming, Spark Shell, and support both Windows and popular Linux distributions. This tutorial provides a quick introduction for creating applications using SparkCLR 1.5.200 and above distribtuions on Windows.    
 
 ## Prerequisites    
 * Apache Spark 1.5.2 built with Scala 2.10. 
@@ -6,14 +6,14 @@ The goal of SparkCLR is to provide C# bindings for Apache Spark Core, Spark Stre
 * 64-bit JDK 7u85 or above; or, 64-bit JDK 8u60 or above. OpenJDK for Windows can be downloaded from [http://www.azul.com/downloads/zulu/zulu-windows/](http://www.azul.com/downloads/zulu/zulu-windows/); Oracle JDK8 for Windows is available at Oracle website.
 
 ## Download SparkCLR distribution
-First, you can download pre-built SparkCLR releases from https://github.com/Microsoft/SparkCLR/releases. When you unzip a SparkCLR distribution, you will see a directory layout as follows - 
+First, you need to download pre-built SparkCLR distributions from https://github.com/Microsoft/SparkCLR/releases. When you unzip a SparkCLR distribution, you will see a directory layout as follows - 
 
 ````    
 |-- examples
-    |-- example SparkCLR applications
+    |-- Example SparkCLR applications
 |-- localmode
-    |-- Scripts for running samples in local mode
-|-- run
+    |-- Scripts for running samples and examples in local mode
+|-- runtime
     |-- bin
         |-- SparkCLR Nuget package binaries and its dependencies
     |-- data    
@@ -26,15 +26,16 @@ First, you can download pre-built SparkCLR releases from https://github.com/Micr
         |-- SparkCLR job submission scripts
 ```` 
 
-You can run all the samples locally by invoking `localmode\RunSamples.cmd`. The script automatically downloads Apache Spark distribution and executes the samples on your local machine.
+You can run all the samples locally by invoking `localmode\RunSamples.cmd`. The script automatically downloads Apache Spark distribution and run the samples on your local machine. Note: Apache Spark distribution is a greater than 200 Mbytes download; `Runsamples.cmd` only downloads the Apache Spark distribution once.
 
 ## Run first SparkCLR application
 You can always start with `examples\Pi`. The steps below help you run your first SparkCLR application locally - 
-* Build the project in Visual Studio 2013 or above. Note that SparkCLR package referenced in `packages.config` and `Pi.csproj` should be available at <http://nuget.org> already (just search SparkCLR at <http://nuget.org>), Visual Studio (`nuget restore`) will automatically download SparkCLR nuget package;  
-* Change `localmode\RunSamples.cmd`:     
-    - Add a new line `set PI_DIR=<Pi bin\[debug|release]>` next to `set SAMPLES_DIR=%SPARKCLR_HOME%\samples`;  
-    - Replace `call sparkclr-submit.cmd...` with `call sparkclr-submit.cmd --exe Pi.exe %PI_DIR% spark.local.dir %TEMP_DIR% %*`  
-    - Invoke `localmode\Runsamples.cmd` to run Pi program locally.
+* Build the project in Visual Studio 2013 or above. Note that SparkCLR package referenced in `packages.config` and `Pi.csproj` will be automatically downloaded by Visual Studio (`nuget restore`) from <http://nuget.org>;
+* Invoke `runsample.cmd`: 
+````  
+cd localmode
+runsamples.cmd --exe Pi.exe <Pi\bin\[debug|release]> spark.local.dir %temp%
+````
 
 
 
