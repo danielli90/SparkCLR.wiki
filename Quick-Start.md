@@ -19,7 +19,7 @@ First, you can download pre-built SparkCLR releases from https://github.com/Micr
     |-- data    
         |-- Data files used by the samples
     |-- lib
-        |-- SparkCLR Maven Central package
+        |-- SparkCLR jar file, available at Maven Central as well
     |-- samples
         |-- SparkCLR samples
     |-- scripts
