@@ -11,7 +11,7 @@ First, you can download pre-built SparkCLR releases from https://github.com/Micr
 ````    
 |-- examples
     |-- example SparkCLR applications
-|-- localscript
+|-- localmode
     |-- Scripts for running samples in local mode
 |-- run
     |-- bin
