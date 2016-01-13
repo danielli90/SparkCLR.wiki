@@ -9,21 +9,21 @@ The goal of SparkCLR is to provide C# bindings for Apache Spark Core, Spark Stre
 First, you can download pre-built SparkCLR releases from https://github.com/Microsoft/SparkCLR/releases. When you unzip a SparkCLR distribution, you will see a directory layout as follows - 
 
 ````    
+|-- examples
+    |-- example SparkCLR applications
+|-- localscript
+    |-- Scripts for running samples in local mode
 |-- run
     |-- bin
         |-- SparkCLR Nuget package binaries and its dependencies
     |-- data    
         |-- Data files used by the samples
-    |-- examples
-        |-- example SparkCLR applications
     |-- lib
         |-- SparkCLR Maven Central package
     |-- samples
         |-- SparkCLR samples
     |-- scripts
         |-- SparkCLR job submission scripts
-|-- localscript
-    |-- Scripts for running samples in local mode
 ```` 
 
 You can run all the samples locally by invoking `localscripts\RunSamples.cmd`. The script automatically downloads Apache Spark distribution and executes the samples on your local machine.
