@@ -26,16 +26,15 @@ First, you can download pre-built SparkCLR releases from https://github.com/Micr
         |-- SparkCLR job submission scripts
 ```` 
 
-You can run all the samples locally by invoking `localscripts\RunSamples.cmd`. The script automatically downloads Apache Spark distribution and executes the samples on your local machine.
+You can run all the samples locally by invoking `localmode\RunSamples.cmd`. The script automatically downloads Apache Spark distribution and executes the samples on your local machine.
 
 ## Run first SparkCLR application
 You can always start with `examples\Pi`. The steps below help you run your first SparkCLR application locally - 
-* Build the project in Visual Studio 2013 or above. Note that SparkCLR package referenced in `packages.config` and `Pi.csproj` should be available at <http://nuget.org> already (just search SparkCLR at <http://nuget.org>), Visual Studio (`nuget restore`) will automatically download SparkCLR nuget package;
-* Xcopy `Pi` `bin\[debug|release]` to a new directory next to `samples` in the layout above, let's say the new directory is `Pi`;  
-* Change `localscript\RunSamples.cmd`:     
-    - Add a new line `set PI_DIR=%SPARKCLR_HOME%\PI` below `set SAMPLES_DIR=%SPARKCLR_HOME%\samples`;  
+* Build the project in Visual Studio 2013 or above. Note that SparkCLR package referenced in `packages.config` and `Pi.csproj` should be available at <http://nuget.org> already (just search SparkCLR at <http://nuget.org>), Visual Studio (`nuget restore`) will automatically download SparkCLR nuget package;  
+* Change `localmode\RunSamples.cmd`:     
+    - Add a new line `set PI_DIR=<Pi bin\[debug|release]>` next to `set SAMPLES_DIR=%SPARKCLR_HOME%\samples`;  
     - Replace `call sparkclr-submit.cmd...` with `call sparkclr-submit.cmd --exe Pi.exe %PI_DIR% spark.local.dir %TEMP_DIR% %*`  
-    - Invoke `localscripts\Runsamples.cmd` to run Pi program locally.
+    - Invoke `localmode\Runsamples.cmd` to run Pi program locally.
 
 
 
