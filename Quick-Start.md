@@ -33,8 +33,8 @@ You can always start with `examples\Pi`. The steps below help you run your first
 1. Search `SparkCLR` at <http://nuget.org>, and update SparkCLR package versions in `packages.config` and `Pi.csproj`, and then rebuild the project in Visual Studio 2013 or above;
 2. XCopy `Pi` `bin\[debug|release]` to a new directory next to `samples` in the layout above, let's say the new directory is `Pi`;
 3. Change `localscript\RunSamples.cmd` - 
-  - Add a new line `set PI_DIR=%SPARKCLR_HOME%\PI` below `set SAMPLES_DIR=%SPARKCLR_HOME%\samples`;
-  - Replace `call sparkclr-submit.cmd...` with `call spark-submit.cmd --exe Pi.exe %PI_DIR% spark.local.dir %TEMP_DIR% %*`
+    - Add a new line `set PI_DIR=%SPARKCLR_HOME%\PI` below `set SAMPLES_DIR=%SPARKCLR_HOME%\samples`;  
+    - Replace `call sparkclr-submit.cmd...` with `call spark-submit.cmd --exe Pi.exe %PI_DIR% spark.local.dir %TEMP_DIR% %*`  
 
 Invoke `localscripts\Runsamples.cmd` to run Pi program locally.
 
